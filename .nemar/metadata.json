@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "STN local field potentials from awake Parkinson's disease patients ON and OFF medication, with and without DBS (Wiest et al. 2023)",
-  "description": "Subthalamic nucleus (STN) local field potentials recorded together with scalp EEG and accelerometers from patients with Parkinson's disease, 3-6 days after DBS surgery while the leads were externalised. Recordings were made OFF and ON dopaminergic medication, at rest and during 130 Hz STN deep brain stimulation sessions. The data underlie an analysis showing that the aperiodic exponent of STN field potentials increases with levodopa and with DBS, reflecting excitation/inhibition balance.",
-  "methods_description": "STN LFPs were recorded from externalised DBS leads (Medtronic, Boston Scientific or Abbott) using TMSi Porti (2048 Hz) or TMSi SAGA32 (4096 Hz) amplifiers, with scalp EEG and accelerometers. Stimulation used a custom in-house neurostimulator delivering symmetric biphasic constant-current 130 Hz pulses at the middle contacts. Recordings were made at rest and during stimulation sessions, OFF and ON medication, and exported from Spike2 to MATLAB, then converted to BrainVision format.",
+  "description": "Subthalamic nucleus (STN) local field potentials recorded together with scalp EEG and accelerometry from patients with Parkinson's disease 3-6 days after DBS surgery, while the leads were externalised. Recordings were made OFF and ON dopaminergic medication, at rest and during 130 Hz STN deep brain stimulation sessions. The data underlie an analysis showing that the aperiodic exponent of STN field potentials increases with levodopa and with DBS, reflecting excitation/inhibition balance.",
+  "methods_description": "STN LFPs were recorded from externalised DBS leads (Medtronic, Boston Scientific or Abbott) with TMSi Porti (2048 Hz) or TMSi SAGA32 (4096 Hz) amplifiers, alongside scalp EEG, accelerometers and, where available, ECG/EMG. Recordings were made at rest and during 130 Hz biphasic constant-current stimulation delivered by a custom in-house neurostimulator, in both OFF and ON medication states. Spike2 exports were converted to BrainVision format.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,7 @@
   },
   "keywords": [
     {
-      "term": "local field potentials"
+      "term": "local field potential"
     },
     {
       "term": "Subthalamic Nucleus",
@@ -32,6 +32,7 @@
     {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
@@ -40,7 +41,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "levodopa"
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
     },
     {
       "term": "aperiodic exponent"
@@ -124,8 +127,7 @@
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "9bb7ff5c4cee2cf911cfb60e7129352d3b6a47c5fa00a7e2f80ea3eec2844721"
+  "source_hash": "684a3d790a3d5d78973204ea5cd087ee3ffa1be765fcb7aba7b1f30447e0043c"
 }
